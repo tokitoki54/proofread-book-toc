@@ -1,0 +1,4 @@
+interface:
+  display_name: "书稿目录校对 · Book TOC Proofreading"
+  short_description: "核对书稿目录与正文题头、层级和实印起页，并从正文反查目录漏项"
+  default_prompt: "请用 $proofread-book-toc 校对这份书稿 PDF 的目录与正文，给出真正需要编辑处理的问题和核对范围。"
